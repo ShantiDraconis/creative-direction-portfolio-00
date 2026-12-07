@@ -47,3 +47,7 @@ Independent concepts are distinguished from delivered work. No affiliation or en
 ## Fleet reliability and technical management
 
 [Independent fleet management simulation](13-fleet-reliability/README.md)
+
+## M-Core enterprise management
+
+[Proposed evidence-led operational adapter](14-m-core-enterprise-management/README.md)
