@@ -4,3 +4,8 @@ Independent concept development for live experiences, visual dramaturgy and cere
 
 [Creative-to-technical brief](../docs/creative-to-technical-brief.md)
 [Visual storyboard](../docs/visual-storyboard.md)
+
+## Explore
+
+- [vision](vision.md)
+- [Portfolio home](../README.md)
