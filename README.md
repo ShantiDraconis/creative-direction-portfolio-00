@@ -39,3 +39,7 @@ Independent concepts are distinguished from delivered work. No affiliation or en
 - [Maritime installations](case-studies/02-maritime-installations.md)
 - [Theatre and festivals](case-studies/03-theatre-festivals.md)
 - [Hospitality and adaptive reuse](case-studies/04-hospitality-adaptive-reuse.md)
+
+## Leadership and behavioural competencies
+
+[Professional competency framework](12-leadership-behaviour/README.md)
