@@ -8,3 +8,5 @@ Career focus: creative direction, experiential design and technical project coor
 
 - [career journey](career-journey.md)
 - [Portfolio home](../README.md)
+
+- [Professional narrative](professional-narrative.md)
