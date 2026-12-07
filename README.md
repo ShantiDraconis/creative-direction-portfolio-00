@@ -43,3 +43,7 @@ Independent concepts are distinguished from delivered work. No affiliation or en
 ## Leadership and behavioural competencies
 
 [Professional competency framework](12-leadership-behaviour/README.md)
+
+## Fleet reliability and technical management
+
+[Independent fleet management simulation](13-fleet-reliability/README.md)
