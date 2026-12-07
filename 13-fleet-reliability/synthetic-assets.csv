@@ -1,0 +1,7 @@
+asset_class,units,exposure_hours,incidents,downtime_hours,repair_cost_gbp
+Moving lights,40,40000,20,60,4000
+LED fixtures,30,30000,6,12,600
+Audio amplifiers,10,10000,4,16,1200
+Media servers,5,5000,5,30,2500
+Network switches,10,10000,3,6,450
+Control consoles,5,5000,2,8,1000
