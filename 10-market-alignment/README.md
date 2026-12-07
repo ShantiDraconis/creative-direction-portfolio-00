@@ -13,3 +13,5 @@ One multidisciplinary profile, multiple role-specific evidence routes. These are
 | Hospitality and destinations | Experience design, operations coordinator | [Hospitality](../case-studies/04-hospitality-adaptive-reuse.md) |
 
 Director-level roles are progression targets, not established titles. Work authorization, professional registration and job-specific requirements must be checked separately.
+
+[Employer landscape](employer-landscape.md) · [Evidence register](../11-evidence/README.md) · [Portfolio home](../README.md)
