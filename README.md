@@ -51,3 +51,7 @@ Independent concepts are distinguished from delivered work. No affiliation or en
 ## M-Core enterprise management
 
 [Proposed evidence-led operational adapter](14-m-core-enterprise-management/README.md)
+
+## People and organisational governance
+
+[Management experience, team model and quantitative reference](15-people-governance/README.md)
