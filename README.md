@@ -29,3 +29,13 @@ International live entertainment and maritime technical experience, with a focus
 - [Ecletic S — YouTube](https://www.youtube.com/@Ecleti-cs)
 
 Independent concepts are distinguished from delivered work. No affiliation or endorsement is implied. Confidential supporting records are not included in the curated sections.
+
+## Market alignment and evidence
+
+- [Professional narrative](01-professional-profile/professional-narrative.md)
+- [Market alignment](10-market-alignment/README.md)
+- [Employer landscape](10-market-alignment/employer-landscape.md)
+- [Evidence register](11-evidence/README.md)
+- [Maritime installations](case-studies/02-maritime-installations.md)
+- [Theatre and festivals](case-studies/03-theatre-festivals.md)
+- [Hospitality and adaptive reuse](case-studies/04-hospitality-adaptive-reuse.md)
